@@ -1,0 +1,7 @@
+{
+  "name": "HeartCare - Advanced Student Management System",
+  "description": "A comprehensive special education management platform for students with hearing impairments, featuring AI-powered medical report analysis and advanced data analytics.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
